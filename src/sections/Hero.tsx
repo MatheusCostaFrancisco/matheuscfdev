@@ -27,8 +27,8 @@ export function Hero() {
         <img
           src={profilePhoto}
           alt={profile.photoAlt}
-          width={200}
-          height={200}
+          width={512}
+          height={512}
           fetchPriority="high"
           className="size-40 shrink-0 rounded-2xl object-cover shadow-lg sm:size-48 md:size-64"
         />
