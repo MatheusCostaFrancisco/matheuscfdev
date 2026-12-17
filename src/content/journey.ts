@@ -55,7 +55,7 @@ const en: Journey = {
       number: 0,
       title: 'How LLMs think',
       study: [
-        { label: 'Tokenization and sampling (temperature, top-p, logprobs)', done: false },
+        { label: 'Tokenization and sampling (temperature, top-p, logprobs)', done: true },
         { label: 'Attention, context window and KV cache', done: false },
         { label: 'Embeddings and similarity', done: false },
         { label: 'Prompting (few-shot, chain of thought)', done: false },
@@ -196,7 +196,7 @@ const ptBR: Journey = {
       number: 0,
       title: 'Como LLMs pensam',
       study: [
-        { label: 'Tokenização e sampling (temperature, top-p, logprobs)', done: false },
+        { label: 'Tokenização e sampling (temperature, top-p, logprobs)', done: true },
         { label: 'Atenção, janela de contexto e KV cache', done: false },
         { label: 'Embeddings e similaridade', done: false },
         { label: 'Prompting (few-shot, chain of thought)', lang: 'en', done: false },

@@ -25,7 +25,7 @@ Fonte de verdade da página **Jornada** do site (antiga Roadmap 2027). Versão *
 
 ## Mundo 0 · Como LLMs pensam
 
-- [ ] Tokenização e sampling (temperature, top-p, logprobs)
+- [x] Tokenização e sampling (temperature, top-p, logprobs)
 - [ ] Atenção, janela de contexto e KV cache
 - [ ] Embeddings e similaridade
 - [ ] Prompting (few-shot, chain of thought)
